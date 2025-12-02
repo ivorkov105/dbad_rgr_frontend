@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBAD RGR Client</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Меню</h2>
+            <nav id="nav-menu">
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1 id="page-title">Добро пожаловать</h1>
+            </header>
+
+            <div id="toolbar" class="toolbar hidden">
+                <input type="text" id="search-input" placeholder="Поиск...">
+                <button id="search-btn" class="btn primary">Найти</button>
+                <button id="add-btn" class="btn success">Добавить</button>
+            </div>
+
+            <div id="data-container">
+                <p>Выберите раздел в меню слева.</p>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <h2 id="modal-title">Редактирование</h2>
+            <form id="modal-form">
+                <div id="form-fields"></div>
+                <div class="form-actions">
+                    <button type="submit" class="btn success">Сохранить</button>
+                    <button type="button" id="cancel-modal" class="btn danger">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
